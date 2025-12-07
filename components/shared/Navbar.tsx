@@ -53,15 +53,15 @@ const Navbar = () => {
             whileHover={{ scale: 1.05 }}
             className="flex items-center space-x-2"
           >
-            <div className="w-12 h-12 flex items-center justify-center">
+            <div className="w-28 lg:w-36 h-12 flex items-center justify-center">
               <Image
-                src="/images/Logo_icon.png"
+                src="/images/Logo.png"
                 alt="teqnogen"
-                width={50}
+                width={150}
                 height={50}
               />
             </div>
-            <span className="text-xl font-bold">Technogen</span>
+            {/* <span className="text-xl font-bold">Technogen</span> */}
           </motion.div>
 
           {/* Desktop Navigation */}
@@ -70,7 +70,7 @@ const Navbar = () => {
               <button
                 key={link.name}
                 onClick={() => scrollToSection(link.href)}
-                className="hover:text-accent transition-colors relative cursor-pointer group"
+                className="hover:text-primary transition-colors relative cursor-pointer group"
               >
                 {link.name}
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#389a5b] transition-all duration-300 group-hover:w-full" />

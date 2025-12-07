@@ -48,22 +48,6 @@ const Services = () => {
 
   return (
     <section id="services" className="py-32 relative overflow-hidden">
-      <div className="absolute inset-0 bg-linear-to-b from-background to-card" />
-
-      {/* Decorative elements */}
-      <motion.div
-        className="absolute top-1/4 left-0 w-64 h-64 bg-primary/20 rounded-full blur-3xl"
-        animate={{
-          x: [0, 100, 0],
-          y: [0, 50, 0],
-        }}
-        transition={{
-          duration: 20,
-          repeat: Infinity,
-          ease: "easeInOut",
-        }}
-      />
-
       <div className="container mx-auto px-4 relative z-10" ref={ref}>
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -102,7 +86,7 @@ const Services = () => {
               disableOnInteraction: false,
             }}
             modules={[EffectCoverflow, Pagination, Autoplay]}
-            className="pb-16!"
+            className="pb-16! pt-10!"
           >
             {services.map((service, index) => {
               const Icon = service.icon;

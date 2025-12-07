@@ -39,7 +39,7 @@ const Banner = () => {
       {dots.map((dot, i) => (
         <motion.div
           key={i}
-          className="absolute w-1 h-1 bg-black rounded-full"
+          className="absolute w-1.5 h-1.5 bg-secondary rounded-full"
           initial={{
             x: dot.x,
             y: dot.y,
@@ -64,13 +64,13 @@ const Banner = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="inline-flex items-center gap-2 px-6 py-3 mt-4 rounded-full glass bg-[#389a5b]/5 border-2 border-primary mb-8 shadow-glow"
+            className="inline-flex items-center gap-2 px-2 sm:px-6 py-3 mt-20 xl:mt-4 rounded-full glass bg-[#389a5b]/5 border-2 border-primary mb-8 shadow-glow"
           >
             <motion.div
               animate={{ rotate: 360 }}
               transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
             >
-              <Sparkles className="w-5 h-5 text-accent" />
+              <Sparkles className="w-5 h-5 text-primary" />
             </motion.div>
             <span className="text-sm font-semibold tracking-wide">
               Building the Future of Software
@@ -86,7 +86,7 @@ const Banner = () => {
           >
             We Build{" "}
             <motion.span
-              className="text-accent inline-block"
+              className="text-primary inline-block"
               animate={{
                 backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"],
               }}
@@ -105,7 +105,7 @@ const Banner = () => {
                 }}
                 transition={{ duration: 2, repeat: Infinity }}
               >
-                <Star className="w-8 h-8 text-accent fill-accent" />
+                <Star className="w-8 h-8 text-primary fill-primary" />
               </motion.div>
             </span>
           </motion.h1>
@@ -181,7 +181,7 @@ const Banner = () => {
       </div>
 
       {/* Enhanced scroll indicator */}
-      <motion.div
+      {/* <motion.div
         className="absolute top-[calc(100dvh-70px)] left-1/2 -translate-x-1/2"
         animate={{ y: [0, 10, 0] }}
         transition={{ duration: 2, repeat: Infinity }}
@@ -193,7 +193,7 @@ const Banner = () => {
             transition={{ duration: 2, repeat: Infinity }}
           />
         </div>
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 };
